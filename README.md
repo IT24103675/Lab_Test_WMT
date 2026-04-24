@@ -1,8 +1,8 @@
 # MERN Item Manager – Lab Test
 
 ## Student Information
-- **Student ID:** [Your Student ID]
-- **Name:** [Your Full Name]
+- **Student ID:** IT24103675
+- **Name:** Bandara H. M. T. A.
 - **Course:** SE2020 – Web and Mobile Technologies
 
 ## Project Overview
